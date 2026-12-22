@@ -1,0 +1,9 @@
+ClickPulse Android
+Copyright 2026 PRICEIT
+
+This product uses Android platform APIs. Android SDK, JDK, bundletool and the
+test-only Android JSON library are not included in the application.
+ChatGPT and OpenAI are trademarks of OpenAI. ClickPulse is independent.
+The ChatGPT sign-in logo is provided by OpenAI for sign-in UI. This project's
+license does not grant rights in OpenAI marks. Source:
+https://developers.openai.com/assets/siwc/sign-in-buttons/chatgpt-logo-white.svg

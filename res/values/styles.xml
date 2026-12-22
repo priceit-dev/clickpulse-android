@@ -1,0 +1,10 @@
+<resources>
+    <string name="description">버튼을 눌러 시킨 일에만 사용합니다. 선택한 앱 화면을 읽고 정해진 검색 버튼을 누르거나 빈칸에 입력합니다. 결제와 전송은 직접 해 주세요.</string>
+    <style name="Theme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F6F8F7</item>
+        <item name="android:colorAccent">#006C54</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
